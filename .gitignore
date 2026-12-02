@@ -1,0 +1,29 @@
+# Environment & Private Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+credentials*.json
+
+# Database Dumps & Runtime Storage
+*.sql
+*.sqlite
+*.db
+*.dump
+storage/
+
+# Logs & Temporary / Editor / OS Files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
